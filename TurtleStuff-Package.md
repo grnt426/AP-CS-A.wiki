@@ -12,4 +12,5 @@ TriangleSpiral draws slightly irregular polygons with increasing side length and
 
 [[/images/triangle spiral.png|nearly equilateral triangles expanding from the center, slightly larger and slightly rotated from the previous. The end result is three spirals expanding outwards into infinity.]]
 
-Requirements: All can be run self-contained with Java 11.
+## Requirements
+All can be run self-contained with Java 10.
